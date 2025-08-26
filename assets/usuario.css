@@ -1,0 +1,27 @@
+.correcto {
+    color: green;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+
+    animation: desaparecer 1s forwards;
+    animation-delay: 2s;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+
+    animation: desaparecer 1s forwards;
+    animation-delay: 2s;
+}
+
+@keyframes desaparecer {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
